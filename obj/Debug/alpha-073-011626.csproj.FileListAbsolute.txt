@@ -1,0 +1,7 @@
+C:\Users\misap\source\repos\alpha-073-011626\obj\Debug\alpha-073-011626.csproj.AssemblyReference.cache
+C:\Users\misap\source\repos\alpha-073-011626\obj\Debug\alpha-073-011626.csproj.CoreCompileInputs.cache
+C:\Users\misap\source\repos\alpha-073-011626\bin\Debug\alpha-073-011626.exe.config
+C:\Users\misap\source\repos\alpha-073-011626\bin\Debug\alpha-073-011626.exe
+C:\Users\misap\source\repos\alpha-073-011626\bin\Debug\alpha-073-011626.pdb
+C:\Users\misap\source\repos\alpha-073-011626\obj\Debug\alpha-073-011626.exe
+C:\Users\misap\source\repos\alpha-073-011626\obj\Debug\alpha-073-011626.pdb
